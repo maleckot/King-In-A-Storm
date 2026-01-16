@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Monster
+  - Weapons
+  - HealthPotion
+  - Gem
+  - Coin
+  - Exp
+  - map
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Player
+  - Wall
+  - Monster
+  - Boss
+  - exp pick up
+  - weapon
+  - Player Map boundary
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: BG
+    uniqueID: 4060983757
+    locked: 0
+  - name: Skills
+    uniqueID: 3904714071
+    locked: 0
+  - name: Pick Ups
+    uniqueID: 1522753727
+    locked: 0
+  - name: monster
+    uniqueID: 645452425
+    locked: 0
+  - name: Ultimate
+    uniqueID: 930826563
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0

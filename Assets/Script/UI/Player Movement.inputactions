@@ -1,0 +1,34 @@
+{
+    "name": "Player Movement",
+    "maps": [
+        {
+            "name": "Movement",
+            "id": "5e781600-6675-49d8-b9b2-90a59bf23d1d",
+            "actions": [
+                {
+                    "name": "Input",
+                    "type": "Value",
+                    "id": "2a837f0a-19bc-47f1-8d5d-6bc91b2f0619",
+                    "expectedControlType": "Vector2",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "ac41ff12-bef0-40a2-9010-962efe286a3a",
+                    "path": "<Gamepad>/leftStick",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Input",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}

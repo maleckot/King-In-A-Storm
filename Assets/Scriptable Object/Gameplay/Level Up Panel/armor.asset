@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b9104b533f4f3a14a8a02f71abf09242, type: 3}
+  m_Name: armor
+  m_EditorClassIdentifier: 
+  name: Armor
+  neworupgradelabel: Enhancements
+  skillIcon: {fileID: 21300000, guid: 34510376e980cf6488df5771d9aabda5, type: 3}
+  abilityname: Armor
+  description: Armor determines the number of damage the player can take decreased
+    by a modifier

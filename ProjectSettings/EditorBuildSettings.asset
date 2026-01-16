@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Opening Scene.unity
+    guid: 882f1c7f013fb15428b25e544b4ddaf4
+  - enabled: 1
+    path: Assets/Scenes/Cut Scene.unity
+    guid: d0dc3b53b4eb95f479ae3e03fc31e722
+  - enabled: 1
+    path: Assets/Scenes/Main Menu.unity
+    guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 1
+    path: Assets/Scenes/Game Mode Scene.unity
+    guid: cd8cbf03d13eca7408c10530511c5575
+  - enabled: 1
+    path: Assets/Scenes/Load Out Scene.unity
+    guid: 642be05103a7cac47998501b3ae00a37
+  - enabled: 1
+    path: Assets/Scenes/Map 1.unity
+    guid: f0163c6b15c235c45b92cdda1297c8c8
+  - enabled: 1
+    path: Assets/Scenes/Map 2.unity
+    guid: 5b19a4fba9605524b8b17a518bf24dfe
+  - enabled: 1
+    path: Assets/Scenes/Map 3.unity
+    guid: aa91d9c07ed60d249ae153318e022e01
+  - enabled: 1
+    path: Assets/Scenes/Map 4.unity
+    guid: 9d7cf57ab1575df4aa65e123f95fa8a1
+  - enabled: 1
+    path: Assets/Scenes/Map 1 Endless.unity
+    guid: 288b2e4d9d280584a878f6be37793df5
+  - enabled: 1
+    path: Assets/Scenes/Map 2 Endless.unity
+    guid: a5adfd2dffa2c664283555d09815abc1
+  - enabled: 1
+    path: Assets/Scenes/Map 3 Endless.unity
+    guid: 9959a2668b9c6ba41af26477512ea15b
+  - enabled: 1
+    path: Assets/Scenes/Map 4 Endless.unity
+    guid: 24f16bdb7ef7d9f4cab50e58ba1d346b
+  - enabled: 0
+    path: Assets/Scenes/Controls.unity
+    guid: 2c0c3d9b80144cb4e857e3b5a3994b2c
+  m_configObjects: {}

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 105a517597674514c9fadbbb46902c7f, type: 3}
+  m_Name: CoolDown
+  m_EditorClassIdentifier: 
+  name: COOLDOWN
+  description: 'Cooldown determines the rate at which how frequent the player can
+    cast power ups and passives. Upgrade cooldown to cast faster by N% per rank (maximum
+    of N%) '
+  Icon: {fileID: 21300000, guid: 8f437b19df01d4a4294908d4bddf42f7, type: 3}
+  Cost: 10
+  Stat: 10
+  Statlabel: 'CD:'
+  CurrentLevel: 1
+  MaxLevel: 5
+  UpgradeProgress: []

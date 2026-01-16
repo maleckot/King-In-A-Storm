@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b9104b533f4f3a14a8a02f71abf09242, type: 3}
+  m_Name: Decay
+  m_EditorClassIdentifier: 
+  name: Aura of Decay
+  neworupgradelabel: Enhancements
+  skillIcon: {fileID: 21300000, guid: 3154cc3f6ab2fe44681b153b4b437e3d, type: 3}
+  abilityname: Aura of Decay
+  description: A constant aura of necrotic energy surrounds the player, dealing damage
+    over time to nearby enemies.
